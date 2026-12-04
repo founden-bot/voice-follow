@@ -44,6 +44,14 @@ npm run build   # src/voice-follow.ts to dist/
 npm test        # node --test
 ```
 
+## Related tools from YapCam
+
+- [Free web teleprompter](https://yapcam.cc/teleprompter): live browser teleprompter powered by this engine
+- [Video script timer](https://yapcam.cc/script-timer): words-to-minutes speech length calculator with direct teleprompter hand-off
+- [Video script templates](https://yapcam.cc/script-templates): 25 spoken-ready templates for YouTube, TikTok, Reels, courses and speeches
+- [YapCam MCP server](https://yapcam.cc/assistants): send scripts directly from Claude or ChatGPT to the teleprompter (`https://yapcam.cc/api/mcp`)
+- [YapCam for iPhone](https://apps.apple.com/app/id6809358324): 4K iPhone camera with Follow voice under the front lens
+
 ## License
 
 MIT
