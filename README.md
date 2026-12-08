@@ -55,3 +55,10 @@ npm test        # node --test
 ## License
 
 MIT
+
+## Related resources from YapCam
+
+- [Free browser teleprompter](https://yapcam.cc/teleprompter): runs `voice-follow` directly in Chrome, Edge, and Safari
+- [Video script timer](https://yapcam.cc/script-timer): convert word count to speaking duration and spot long sentences
+- [40 video script templates](https://yapcam.cc/script-templates): editable spoken-ready templates with live reading-time calculation
+- [Reading-aloud pace study](https://yapcam.cc/reading-aloud-pace): open CC BY 4.0 dataset measuring 391 audiobooks (157 WPM English median)
