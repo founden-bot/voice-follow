@@ -52,6 +52,17 @@ npm test        # node --test
 - [YapCam MCP server](https://yapcam.cc/assistants): send scripts directly from Claude or ChatGPT to the teleprompter (`https://yapcam.cc/api/mcp`)
 - [YapCam for iPhone](https://apps.apple.com/app/id6809358324): 4K iPhone camera with Follow voice under the front lens
 
+## Free Creator & Developer Tools Powered by `voice-follow`
+
+- **[Free Online Voice-Following Teleprompter](https://yapcam.cc/teleprompter)** (33 languages, mirror mode, zero sign-up)
+- **[SRT, VTT & YouTube Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)** (plus plain script to timed `.srt` / `.vtt` export)
+- **[Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)** + **[30-Second Speaking Speed Test (WPM)](https://yapcam.cc/wpm-test)**
+- **[56 Editable Video Script Templates (+ Printable PDF)](https://yapcam.cc/script-templates)** & **[36 Video Script Hooks](https://yapcam.cc/video-hooks)**
+- **[Teleprompter Distance & Eye-Contact Calculator](https://yapcam.cc/teleprompter-distance)** & **[Printable Speech Cue Card Maker](https://yapcam.cc/cue-cards)**
+- **[Reading-Aloud Pace Study (391 Audiobooks, CC BY 4.0 CSV)](https://yapcam.cc/reading-aloud-pace)**
+- **[Send Scripts from ChatGPT, Claude & Cursor via MCP](https://yapcam.cc/assistants)** (`https://yapcam.cc/api/mcp`)
+- **[YapCam for iPhone & iPad on the App Store](https://apps.apple.com/app/id6809358324)** (4K camera with voice-following teleprompter under the front lens)
+
 ## License
 
 MIT
