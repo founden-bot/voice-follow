@@ -70,6 +70,10 @@ MIT
 ## Related resources from YapCam
 
 - [Free browser teleprompter](https://yapcam.cc/teleprompter): runs `voice-follow` directly in Chrome, Edge, and Safari
-- [Video script timer](https://yapcam.cc/script-timer): convert word count to speaking duration and spot long sentences
-- [40 video script templates](https://yapcam.cc/script-templates): editable spoken-ready templates with live reading-time calculation
+- [SRT & transcript to teleprompter converter](https://yapcam.cc/srt-teleprompter): strip timestamps from SRT, VTT, and YouTube transcripts or export timed captions
+- [Short-form 60s hook & pacing timer](https://yapcam.cc/short-form-script-timer): test 0 to 3 second hooks and 15s to 90s pacing for Reels, Shorts, and TikTok
+- [Camera eye-line & reading-distance calculator](https://yapcam.cc/eye-line-calculator): calculate exact camera distance, focal length sweep, and font size
+- [Sponsor ad-read & podcast intro timer](https://yapcam.cc/ad-read-timer): time 15s to 120s host reads with promo-code spelling cushions
+- [56 video script templates](https://yapcam.cc/script-templates) (open CC BY 4.0 JSON/CSV dataset: [founden-bot/video-script-templates](https://github.com/founden-bot/video-script-templates))
 - [Reading-aloud pace study](https://yapcam.cc/reading-aloud-pace): open CC BY 4.0 dataset measuring 391 audiobooks (157 WPM English median)
+- [Public Remote MCP Server](https://yapcam.cc/assistants) (`https://yapcam.cc/api/mcp`): 5 tools for ChatGPT, Claude, and Cursor
