@@ -77,3 +77,10 @@ MIT
 - [56 video script templates](https://yapcam.cc/script-templates) (open CC BY 4.0 JSON/CSV dataset: [founden-bot/video-script-templates](https://github.com/founden-bot/video-script-templates))
 - [Reading-aloud pace study](https://yapcam.cc/reading-aloud-pace): open CC BY 4.0 dataset measuring 391 audiobooks (157 WPM English median)
 - [Public Remote MCP Server](https://yapcam.cc/assistants) (`https://yapcam.cc/api/mcp`): 5 tools for ChatGPT, Claude, and Cursor
+
+## Live Creator Tools & Localized Hubs
+
+- [Interactive Script Timer & Smooth-Scroll Pacing Tool (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
+- [Free Voice-Following Browser Teleprompter](https://yapcam.cc/teleprompter)
+- Comparisons: [Elgato Prompter](https://yapcam.cc/compare/elgato) · [Descript Eye Contact](https://yapcam.cc/compare/descript) · [PromptSmart](https://yapcam.cc/compare/promptsmart) · [BIGVU](https://yapcam.cc/compare/bigvu) · [Captions](https://yapcam.cc/compare/captions)
+- Localized App Store Hubs: [Español](https://yapcam.cc/es) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr)
