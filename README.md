@@ -84,3 +84,9 @@ MIT
 - [Free Voice-Following Browser Teleprompter](https://yapcam.cc/teleprompter)
 - Comparisons: [Elgato Prompter](https://yapcam.cc/compare/elgato) · [Descript Eye Contact](https://yapcam.cc/compare/descript) · [PromptSmart](https://yapcam.cc/compare/promptsmart) · [BIGVU](https://yapcam.cc/compare/bigvu) · [Captions](https://yapcam.cc/compare/captions)
 - Localized App Store Hubs: [Español](https://yapcam.cc/es) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr)
+
+## More Free YapCam Creator Tools & Switcher Guides
+
+- [Zero-Upload Browser Script Timer & Local Cue-Card Previewer (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
+- [10 Teleprompter Switcher Guides (BIGVU, Captions, PromptSmart Pro, CapCut, Descript, Elgato & more)](https://yapcam.cc/vs)
+- [15 Creator Script Templates & Camera Setup Hubs](https://yapcam.cc/scripts)
