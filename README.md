@@ -127,3 +127,12 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - [Free Floating Teleprompter for Zoom, Meet & OBS](https://yapcam.cc/floating-teleprompter)
 - App Store localized hubs (iPhone, iPad & Apple Silicon Mac): [English](https://yapcam.cc/) · [Español](https://yapcam.cc/es) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Deutsch](https://yapcam.cc/de) · [日本語](https://yapcam.cc/ja) · [Tiếng Việt](https://yapcam.cc/vi) · [Bahasa Indonesia](https://yapcam.cc/id) · [한국어](https://yapcam.cc/ko) · [Türkçe](https://yapcam.cc/tr)
 - [All 10 On-Device Creator Video Apps by YapCam](https://yapcam.cc/apps) (voice teleprompter, auto captions, offline video transcriber, Target-MB compressor, noise remover, stabilizer, background remover, face blur, dual camera, and audio extractor; iOS code `START2027` gives the first month of YapCam Pro Yearly free through Feb 28, 2027)
+
+## January 2027 Offers & Native Mac/iOS Apps
+
+- **YapCam for Mac on Setapp (Apple Silicon, macOS 26+):** Floats over full-screen Zoom, Keynote, Loom, and OBS with on-device voice following (7 free days on Setapp): https://setapp.com/apps/yapcam
+- **YapCam on the App Store (iPhone, iPad & Apple Silicon Mac):** Free download with 33-language on-device voice following: https://apps.apple.com/app/id6809358324
+  - Code `START2027`: first month of YapCam Pro Yearly free (through Feb 28, 2027)
+  - Code `JAN2027`: first two weeks of YapCam Pro Monthly free (through Feb 28, 2027)
+- **YapCam Web Pro (Windows, Intel Mac, OBS Dock, Browser Floating Window):** 7-day free trial ($0 due today) + code `START2027` auto-applied for 25% off through Jan 31, 2027 ($7.49 once for Web Pro Voice, $36.75 once for Lifetime): https://yapcam.cc/pricing
+- **Free 2027 Educator, Podcaster & Sales-Video Script Pack (12 CC BY 4.0 scripts):** https://github.com/founden-bot/video-script-templates/releases/tag/v2027.4
