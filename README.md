@@ -159,3 +159,11 @@ Ready-to-read spoken scripts for YouTube, LinkedIn, online courses, real estate,
 - **Try live with zero signup:** [Free voice-following browser teleprompter](https://yapcam.cc/teleprompter?utm_source=github&utm_medium=community&utm_campaign=jan2027_switcher&utm_content=voice-follow)
 - **App Store Pro (iPhone, iPad, Apple Silicon Mac, separate purchase):** Redeem **`START2027`** for [1 full month free on Yearly](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027) or **`JAN2027`** for [2 weeks free on Monthly](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) (through Feb 28, 2027).
 - **Web Pro & OBS/Windows Voice (Stripe Checkout, separate purchase):** [7-day $0-today trial + 25% off with `START2027`](https://yapcam.cc/pricing?utm_source=github&utm_medium=community&utm_campaign=jan2027_switcher&utm_content=voice-follow) ($5.99/mo, $19/yr, $49 -> $36.75 once; OBS/Windows Web Pro Voice $9.99 -> $7.49 once, through Jan 31, 2027).
+
+## January 2027 Talking-Head & Client Video Studios (Free in Browser)
+
+Use the same voice-following engine right in your browser without installing anything:
+
+- **Weekly Talking-Head Batch Studio (4 tracks x 4 episodes):** Record four weeks of LinkedIn founder updates, coaching Q&As, course modules, or remote pitches in one sitting at [yapcam.cc/weekly-video](https://yapcam.cc/weekly-video?utm_source=github&utm_medium=readme).
+- **Solo-Professional Client Update & Proposal Studio (5 roles):** Paste 3 to 5 bullet points for founders, consultants, recruiters, realtors, or coaches and record a clean 1-to-3 minute client update with local lower-third branding at [yapcam.cc/client-video](https://yapcam.cc/client-video?utm_source=github&utm_medium=readme).
+- **Mid-take Say again + Script-Matched Captions:** Press `R` (Say again) when you stumble mid-sentence; YapCam rewinds the script while recording continues, cuts the stumbled attempt locally in your browser with zero upload, and exports `.SRT` and `.VTT` captions spelled straight from your script at [yapcam.cc/teleprompter](https://yapcam.cc/teleprompter?utm_source=github&utm_medium=readme).
